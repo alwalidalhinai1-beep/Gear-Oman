@@ -178,7 +178,7 @@ var EN={
 };
 function nm(x){return LANG==='en'&&EN[x.id]?EN[x.id][0]:x.n}
 function ds(x){return LANG==='en'&&EN[x.id]?EN[x.id][1]:x.d}
-var DEP={1:20,9:18,2:20,10:15,3:15,4:5,11:5,12:8,5:30,6:6,7:10,8:15};
+var DEP={1:70,9:60,2:65,10:25,3:25,4:5,11:10,12:20,5:50,6:10,7:20,8:20};
 var CATS=['الكل','أجهزة','أجهزة تحكم','واقع افتراضي','ملحقات','للبيع'];
 var st={q:'',tab:'shop',cat:'الكل',cart:{},days:{},bookings:[]};
 try{var b=localStorage.getItem('gear-bookings');if(b)st.bookings=JSON.parse(b)}catch(e){}
